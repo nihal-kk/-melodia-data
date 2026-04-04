@@ -176,279 +176,279 @@
   ],
   "mylist": [],
   "allSongs": [
-    {
-      "id": "1",
-      "title": "Jaalakaari",
-      "artist": "Sai Abhyankkar",
-      "img": "/songs/trending/photo/jalakkarii.jpeg",
-      "audio": "/songs/trending/song/Jaalakaari.mp3",
-      "mood": "love"
-    },
-    {
-      "id": "2",
-      "title": "Chirapunji",
-      "artist": "Hanan Shah",
-      "img": "/songs/trending/photo/Chirapunji.jpg",
-      "audio": "/songs/trending/song/Chirapunji.mp3",
-      "mood": "love"
-    },
-    {
-      "id": "3",
-      "title": "Empuraane",
-      "artist": "Usha Uthup",
-      "img": "/songs/trending/photo/empuran.jpeg",
-      "audio": "/songs/trending/song/Empuraane.mp3",
-      "mood": "adrenaline"
-    },
-    {
-      "id": "4",
-      "title": "Kaadhal Ponmaan",
-      "artist": "Vishnu Vijay",
-      "img": "/songs/trending/photo/kanl pop.jpeg",
-      "audio": "/songs/trending/song/Kaadhal-Ponmaan.mp3",
-      "mood": "love"
-    },
-    {
-      "id": "5",
-      "title": "King OF Kotha",
-      "artist": "Dabzee",
-      "img": "/songs/trending/photo/King-of-Kotha.jpg",
-      "audio": "/songs/trending/song/King-of-Kotha.mp3",
-      "mood": "adrenaline"
-    },
-    {
-      "id": "6",
-      "title": "Kudukku",
-      "artist": "Vineeth Sreenivasan",
-      "img": "/songs/trending/photo/kuduttu.jpeg",
-      "audio": "/songs/trending/song/Kudukku.mp3",
-      "mood": "love"
-    },
-    {
-      "id": "7",
-      "title": "Thani Lokah Murakkaari",
-      "artist": "Jakes Bejoy",
-      "img": "/songs/trending/photo/lokah-1.jpg",
-      "audio": "/songs/trending/song/Lokah-1.mp3",
-      "mood": "adrenaline"
-    },
-    {
-      "id": "8",
-      "title": "Malayali",
-      "artist": "MBL",
-      "img": "/songs/trending/photo/Malayali.jpg",
-      "audio": "/songs/trending/song/Malayali.mp3",
-      "mood": "rap"
-    },
-    {
-      "id": "9",
-      "title": "Neeye Punchiri",
-      "artist": "Hanan Shah",
-      "img": "public/songs/trending/photo/neeye lokh.jpeg",
-      "audio": "/songs/trending/song/Neeye-Punchiri.mp3",
-      "mood": "love"
-    },
-    {
-      "id": "10",
-      "title": "Sheriya",
-      "artist": "Ed Sheeran",
-      "img": "/songs/trending/photo/SHERIYA.jpg",
-      "audio": "/songs/trending/song/SHERIYA.mp3",
-      "mood": "adrenaline"
-    },
-    {
-      "id": "11",
-      "title": "Oorum Blood",
-      "artist": "Sai Abhyankkar",
-      "img": "/songs/trending/photo/oorum.jpeg",
-      "audio": "/songs/trending/song/Oorum blood.mp3",
-      "mood": "love"
-    },
-    {
-      "id": "12",
-      "title": "Onam Mood",
-      "artist": "Fejo",
-      "img": "/songs/trending/photo/onam.jpeg",
-      "audio": "/songs/trending/song/Onam Mood.mp3",
-      "mood": "happy"
-    },
-    {
-      "id": "13",
-      "title": "Kanmanipoove",
-      "artist": "M.G. Sreekumar",
-      "img": "/songs/trending/photo/kanmani-povu.jpeg",
-      "audio": "/songs/trending/song/Kanmanipoove.mp3",
-      "mood": "happy"
-    },
-    {
-      "id": "14",
-      "title": "hope",
-      "artist": "Brittany Howard",
-      "img": "/songs/trending/photo/hope.jpeg",
-      "audio": "/songs/trending/song/Hope.mp3",
-      "mood": "sad"
-    },
-    {
-      "id": "15",
-      "title": "Aasa Kooda",
-      "artist": "Sai Abhyankkar",
-      "img": "/songs/trending/photo/aasa.jpeg",
-      "audio": "/songs/trending/song/aasa.mp3",
-      "mood": "love"
-    },
-    {
-      "id": "16",
-      "title": "Vatteppam",
-      "artist": "Dabzee",
-      "img": "/songs/trending/photo/Vatteppam.jpeg",
-      "audio": "/songs/trending/song/Vatteppam.mp3",
-      "mood": "happy"
-    },
-    {
-      "id": "17",
-      "title": "Saiyaara Title Song",
-      "artist": "Faheem Abdullah",
-      "img": "/songs/trending/photo/sayyara.jpeg",
-      "audio": "/songs/trending/song/saiyyara.mp3",
-      "mood": "sad"
-    },
-    {
-      "id": "18",
-      "title": "Sajde",
-      "artist": "Faheem Abdullah",
-      "img": "/songs/trending/photo/Sajde.jpeg",
-      "audio": "/songs/trending/song/Sajde.mp3",
-      "mood": "sad"
-    },
-    {
-      "id": "19",
-      "title": "Permaani",
-      "artist": "Safa Musthafa",
-      "img": "/songs/trending/photo/permani.jpeg",
-      "audio": "/songs/trending/song/Permaani.mp3",
-      "mood": "rap"
-    },
-    {
-      "id": "20",
-      "title": "Insaanile",
-      "artist": "Hanan Shah",
-      "img": "/songs/trending/photo/Insaanile.jpeg",
-      "audio": "/songs/trending/song/Insaanile.mp3",
-      "mood": "love"
-    },
-    {
-      "id": "21",
-      "title": "CHAL",
-      "artist": "Dabzee",
-      "img": "/songs/trending/photo/CHAL.jpeg",
-      "audio": "/songs/trending/song/CHAL.mp3",
-      "mood": "love"
-    },
-    {
-      "id": "22",
-      "title": "Jhol",
-      "artist": " Maanu | Annural Khalid",
-      "img": "/songs/trending/photo/jhol.jpeg",
-      "audio": "/songs/trending/song/joul.mp3",
-      "mood": "love"
-    },
-    {
-      "id": "23",
-      "title": "Chaak",
-      "artist": "AZWIN,JOKER,EFY ",
-      "img": "/songs/trending/photo/chaak.jpeg",
-      "audio": "/songs/trending/song/chaak.mp3",
-      "mood": "rap"
-    },
-    {
-      "id": "24",
-      "title": "Powerhouse",
-      "artist": "Lokesh",
-      "img": "/songs/trending/photo/Powerhouse.jpeg",
-      "audio": "/songs/trending/song/Powerhouse.mp3",
-      "mood": "adrenaline"
-    },
-    {
-      "id": "25",
-      "title": "Khalbinnakame",
-      "artist": "Maqbool Mansoor",
-      "img": "/songs/trending/photo/kalb.jpeg",
-      "audio": "/songs/trending/song/Khalbinnakame.mp3",
-      "mood": "sad"
-    },
-    {
-      "id": "26",
-      "title": "Maayunnallo",
-      "artist": "Jakes Bejoy",
-      "img": "/songs/trending/photo/prince.jpeg",
-      "audio": "/songs/trending/song/prince.mp3",
-      "mood": "sad"
-    },
-    {
-      "id": "27",
-      "title": "akale",
-      "artist": "Harib Hussain & Anne Amie",
-      "img": "/songs/trending/photo/akale.jpeg",
-      "audio": "/songs/trending/song/akale.mp3",
-      "mood": "sad"
-    },
-    {
-      "id": "28",
-      "title": "DIA DELÍCIA",
-      "artist": "Nakama, MC Staff, and ΣP.",
-      "img": "/songs/trending/photo/dia.jpeg",
-      "audio": "/songs/trending/song/dia.mp3",
-      "mood": "ponk"
-    },
-    {
-      "id": "29",
-      "title": "No Era Amor",
-      "artist": "Marta Soto and Adrià Salas",
-      "img": "/songs/trending/photo/no-era.jpeg",
-      "audio": "/songs/trending/song/No-era.mp3",
-      "mood": "ponk"
-    },
-    {
-      "id": "30",
-      "title": "SEMPERO",
-      "artist": "QMIIR",
-      "img": "/songs/trending/photo/simparo.jpeg",
-      "audio": "/songs/trending/song/simparo.mp3",
-      "mood": "ponk"
-    },
-    {
-      "id": "31",
-      "title": "FUNK DE BELEZA ",
-      "artist": "Nateki, Scythermane, and MC Mayah. ",
-      "img": "/songs/trending/photo/funk.jpeg",
-      "audio": "/songs/trending/song/funk.mp3",
-      "mood": "ponk"
-    },
-    {
-      "id": "1761650239209",
-      "title": "Marco Blood",
-      "artist": "Ravi Basrur, Dabzee",
-      "img": "/songs/trending/photo/blood.jpg",
-      "audio": "/songs/trending/song/bloodd.mp3",
-      "mood": "adrenaline"
-    },
-    {
-      "id": "1761650817619",
-      "title": "Mazhamegham ",
-      "artist": " Ali Mangad , Sreya Jayadeep.",
-      "img": "/songs/trending/photo/mazha.jpg",
-      "audio": "/songs/trending/song/mazha.mp3",
-      "mood": "breakupsongs"
-    },
-    {
-      "id": "1761715173189",
-      "title": "gaza",
-      "artist": "Pc x Thudwiser ",
-      "img": "/songs/trending/photo/gaza.jpg",
-      "audio": "/songs/trending/song/gaza.mp3",
-      "mood": "sad"
-    },
-     {
+  {
+    "id": "1",
+    "title": "Jaalakaari",
+    "artist": "Sai Abhyankkar",
+    "img": "/songs/trending/photo/jalakkarii.jpeg",
+    "audio": "/songs/trending/song/Jaalakaari.mp3",
+    "mood": "love"
+  },
+  {
+    "id": "2",
+    "title": "Chirapunji",
+    "artist": "Hanan Shah",
+    "img": "/songs/trending/photo/Chirapunji.jpg",
+    "audio": "/songs/trending/song/Chirapunji.mp3",
+    "mood": "love"
+  },
+  {
+    "id": "3",
+    "title": "Empuraane",
+    "artist": "Usha Uthup",
+    "img": "/songs/trending/photo/empuran.jpeg",
+    "audio": "/songs/trending/song/Empuraane.mp3",
+    "mood": "adrenaline"
+  },
+  {
+    "id": "4",
+    "title": "Kaadhal Ponmaan",
+    "artist": "Vishnu Vijay",
+    "img": "/songs/trending/photo/kanl pop.jpeg",
+    "audio": "/songs/trending/song/Kaadhal-Ponmaan.mp3",
+    "mood": "love"
+  },
+  {
+    "id": "5",
+    "title": "King OF Kotha",
+    "artist": "Dabzee",
+    "img": "/songs/trending/photo/King-of-Kotha.jpg",
+    "audio": "/songs/trending/song/King-of-Kotha.mp3",
+    "mood": "adrenaline"
+  },
+  {
+    "id": "6",
+    "title": "Kudukku",
+    "artist": "Vineeth Sreenivasan",
+    "img": "/songs/trending/photo/kuduttu.jpeg",
+    "audio": "/songs/trending/song/Kudukku.mp3",
+    "mood": "love"
+  },
+  {
+    "id": "7",
+    "title": "Thani Lokah Murakkaari",
+    "artist": "Jakes Bejoy",
+    "img": "/songs/trending/photo/lokah-1.jpg",
+    "audio": "/songs/trending/song/Lokah-1.mp3",
+    "mood": "adrenaline"
+  },
+  {
+    "id": "8",
+    "title": "Malayali",
+    "artist": "MBL",
+    "img": "/songs/trending/photo/Malayali.jpg",
+    "audio": "/songs/trending/song/Malayali.mp3",
+    "mood": "rap"
+  },
+  {
+    "id": "9",
+    "title": "Neeye Punchiri",
+    "artist": "Hanan Shah",
+    "img": "public/songs/trending/photo/neeye lokh.jpeg",
+    "audio": "/songs/trending/song/Neeye-Punchiri.mp3",
+    "mood": "love"
+  },
+  {
+    "id": "10",
+    "title": "Sheriya",
+    "artist": "Ed Sheeran",
+    "img": "/songs/trending/photo/SHERIYA.jpg",
+    "audio": "/songs/trending/song/SHERIYA.mp3",
+    "mood": "adrenaline"
+  },
+  {
+    "id": "11",
+    "title": "Oorum Blood",
+    "artist": "Sai Abhyankkar",
+    "img": "/songs/trending/photo/oorum.jpeg",
+    "audio": "/songs/trending/song/Oorum blood.mp3",
+    "mood": "love"
+  },
+  {
+    "id": "12",
+    "title": "Onam Mood",
+    "artist": "Fejo",
+    "img": "/songs/trending/photo/onam.jpeg",
+    "audio": "/songs/trending/song/Onam Mood.mp3",
+    "mood": "happy"
+  },
+  {
+    "id": "13",
+    "title": "Kanmanipoove",
+    "artist": "M.G. Sreekumar",
+    "img": "/songs/trending/photo/kanmani-povu.jpeg",
+    "audio": "/songs/trending/song/Kanmanipoove.mp3",
+    "mood": "happy"
+  },
+  {
+    "id": "14",
+    "title": "hope",
+    "artist": "Brittany Howard",
+    "img": "/songs/trending/photo/hope.jpeg",
+    "audio": "/songs/trending/song/Hope.mp3",
+    "mood": "sad"
+  },
+  {
+    "id": "15",
+    "title": "Aasa Kooda",
+    "artist": "Sai Abhyankkar",
+    "img": "/songs/trending/photo/aasa.jpeg",
+    "audio": "/songs/trending/song/aasa.mp3",
+    "mood": "love"
+  },
+  {
+    "id": "16",
+    "title": "Vatteppam",
+    "artist": "Dabzee",
+    "img": "/songs/trending/photo/Vatteppam.jpeg",
+    "audio": "/songs/trending/song/Vatteppam.mp3",
+    "mood": "happy"
+  },
+  {
+    "id": "17",
+    "title": "Saiyaara Title Song",
+    "artist": "Faheem Abdullah",
+    "img": "/songs/trending/photo/sayyara.jpeg",
+    "audio": "/songs/trending/song/saiyyara.mp3",
+    "mood": "sad"
+  },
+  {
+    "id": "18",
+    "title": "Sajde",
+    "artist": "Faheem Abdullah",
+    "img": "/songs/trending/photo/Sajde.jpeg",
+    "audio": "/songs/trending/song/Sajde.mp3",
+    "mood": "sad"
+  },
+  {
+    "id": "19",
+    "title": "Permaani",
+    "artist": "Safa Musthafa",
+    "img": "/songs/trending/photo/permani.jpeg",
+    "audio": "/songs/trending/song/Permaani.mp3",
+    "mood": "rap"
+  },
+  {
+    "id": "20",
+    "title": "Insaanile",
+    "artist": "Hanan Shah",
+    "img": "/songs/trending/photo/Insaanile.jpeg",
+    "audio": "/songs/trending/song/Insaanile.mp3",
+    "mood": "love"
+  },
+  {
+    "id": "21",
+    "title": "CHAL",
+    "artist": "Dabzee",
+    "img": "/songs/trending/photo/CHAL.jpeg",
+    "audio": "/songs/trending/song/CHAL.mp3",
+    "mood": "love"
+  },
+  {
+    "id": "22",
+    "title": "Jhol",
+    "artist": " Maanu | Annural Khalid",
+    "img": "/songs/trending/photo/jhol.jpeg",
+    "audio": "/songs/trending/song/joul.mp3",
+    "mood": "love"
+  },
+  {
+    "id": "23",
+    "title": "Chaak",
+    "artist": "AZWIN,JOKER,EFY ",
+    "img": "/songs/trending/photo/chaak.jpeg",
+    "audio": "/songs/trending/song/chaak.mp3",
+    "mood": "rap"
+  },
+  {
+    "id": "24",
+    "title": "Powerhouse",
+    "artist": "Lokesh",
+    "img": "/songs/trending/photo/Powerhouse.jpeg",
+    "audio": "/songs/trending/song/Powerhouse.mp3",
+    "mood": "adrenaline"
+  },
+  {
+    "id": "25",
+    "title": "Khalbinnakame",
+    "artist": "Maqbool Mansoor",
+    "img": "/songs/trending/photo/kalb.jpeg",
+    "audio": "/songs/trending/song/Khalbinnakame.mp3",
+    "mood": "sad"
+  },
+  {
+    "id": "26",
+    "title": "Maayunnallo",
+    "artist": "Jakes Bejoy",
+    "img": "/songs/trending/photo/prince.jpeg",
+    "audio": "/songs/trending/song/prince.mp3",
+    "mood": "sad"
+  },
+  {
+    "id": "27",
+    "title": "akale",
+    "artist": "Harib Hussain & Anne Amie",
+    "img": "/songs/trending/photo/akale.jpeg",
+    "audio": "/songs/trending/song/akale.mp3",
+    "mood": "sad"
+  },
+  {
+    "id": "28",
+    "title": "DIA DELÍCIA",
+    "artist": "Nakama, MC Staff, and ΣP.",
+    "img": "/songs/trending/photo/dia.jpeg",
+    "audio": "/songs/trending/song/dia.mp3",
+    "mood": "ponk"
+  },
+  {
+    "id": "29",
+    "title": "No Era Amor",
+    "artist": "Marta Soto and Adrià Salas",
+    "img": "/songs/trending/photo/no-era.jpeg",
+    "audio": "/songs/trending/song/No-era.mp3",
+    "mood": "ponk"
+  },
+  {
+    "id": "30",
+    "title": "SEMPERO",
+    "artist": "QMIIR",
+    "img": "/songs/trending/photo/simparo.jpeg",
+    "audio": "/songs/trending/song/simparo.mp3",
+    "mood": "ponk"
+  },
+  {
+    "id": "31",
+    "title": "FUNK DE BELEZA ",
+    "artist": "Nateki, Scythermane, and MC Mayah. ",
+    "img": "/songs/trending/photo/funk.jpeg",
+    "audio": "/songs/trending/song/funk.mp3",
+    "mood": "ponk"
+  },
+  {
+    "id": "1761650239209",
+    "title": "Marco Blood",
+    "artist": "Ravi Basrur, Dabzee",
+    "img": "/songs/trending/photo/blood.jpg",
+    "audio": "/songs/trending/song/bloodd.mp3",
+    "mood": "adrenaline"
+  },
+  {
+    "id": "1761650817619",
+    "title": "Mazhamegham ",
+    "artist": " Ali Mangad , Sreya Jayadeep.",
+    "img": "/songs/trending/photo/mazha.jpg",
+    "audio": "/songs/trending/song/mazha.mp3",
+    "mood": "breakupsongs"
+  },
+  {
+    "id": "1761715173189",
+    "title": "gaza",
+    "artist": "Pc x Thudwiser ",
+    "img": "/songs/trending/photo/gaza.jpg",
+    "audio": "/songs/trending/song/gaza.mp3",
+    "mood": "sad"
+  },
+  {
     "id": "1761898678029",
     "title": "Sage End - ഓള് (Official Audio)",
     "artist": "Sage End and AZWIN",
@@ -495,6 +495,150 @@
     "img": "/songs/trending/photo/Nebulakal.jpeg",
     "audio": "/songs/trending/song/Nebulakal.mp3",
     "mood": "adrenaline"
+  },
+  {
+    "id": "1775324040185",
+    "title": "Kaathalee Kaathalee From \"96\"",
+    "artist": "Govind Vasantha",
+    "img": "/songs/trending/photo/kaathaale.jpeg",
+    "audio": "/songs/trending/song/kathale.mp3",
+    "mood": "love"
+  },
+  {
+    "id": "1775324217346",
+    "title": "kaathal en kaviye",
+    "artist": "sid sriram",
+    "img": "/songs/trending/photo/kaathal en kaviye.jpeg",
+    "audio": "/songs/trending/song/kathalenn.mp3",
+    "mood": "love"
+  },
+  {
+    "id": "1775324400288",
+    "title": "Ishq Bulaava",
+    "artist": "Vishal shekhar",
+    "img": "/songs/trending/photo/Ishq Bulaava.jpeg",
+    "audio": "/songs/trending/song/Ishq-Bulaava.mp3",
+    "mood": "love"
+  },
+  {
+    "id": "1775324548603",
+    "title": "Mann Mera ",
+    "artist": "varma",
+    "img": "/songs/trending/photo/mennmera.jpeg",
+    "audio": "/songs/trending/song/mann.mp3",
+    "mood": "love"
+  },
+  {
+    "id": "1775324661437",
+    "title": "Pardesiya ",
+    "artist": "sachin",
+    "img": "/songs/trending/photo/pardesiya.jpeg",
+    "audio": "/songs/trending/song/Pardesiya.mp3",
+    "mood": "love"
+  },
+  {
+    "id": "1775324969079",
+    "title": "mannalvala",
+    "artist": "Jakes",
+    "img": "/songs/trending/photo/minnalmaya.jpeg",
+    "audio": "/songs/trending/song/mannalvala.mp3",
+    "mood": "love"
+  },
+  {
+    "id": "1775325048465",
+    "title": "Kokkedelic",
+    "artist": "bibin",
+    "img": "/songs/trending/photo/kokke.jpeg",
+    "audio": "/songs/trending/song/Kokkedelic.mp3",
+    "mood": "love"
+  },
+  {
+    "id": "1775325193328",
+    "title": "Ye Ishq HAi",
+    "artist": "Pritam",
+    "img": "/songs/trending/photo/yeishqhai.jpeg",
+    "audio": "/songs/trending/song/YehishqHai.mp3",
+    "mood": "love"
+  },
+  {
+    "id": "1775325369001",
+    "title": "Hasi",
+    "artist": "AMi mishra",
+    "img": "/songs/trending/photo/hasi.jpeg",
+    "audio": "/songs/trending/song/ami.mp3",
+    "mood": "love"
+  },
+  {
+    "id": "1775326317730",
+    "title": "Neelothi",
+    "artist": "sooraj",
+    "img": "/songs/trending/photo/nilothi song.jpeg",
+    "audio": "/songs/trending/song/Neelothi.mp3",
+    "mood": "love"
+  },
+  {
+    "id": "1775326441120",
+    "title": "Dil Lagana mana tha",
+    "artist": "krish",
+    "img": "/songs/trending/photo/dil lagana mana tha.jpeg",
+    "audio": "/songs/trending/song/dillaga.mp3",
+    "mood": "love"
+  },
+  {
+    "id": "1775326590798",
+    "title": "Dilbar Ki Aankhon",
+    "artist": "jiger",
+    "img": "/songs/trending/photo/dilbar ki aankhon ka.jpeg",
+    "audio": "/songs/trending/song/DilbarKi.mp3",
+    "mood": "love"
+  },
+  {
+    "id": "1775326887771",
+    "title": "Neethanea",
+    "artist": "AR rahman",
+    "img": "/songs/trending/photo/neethanae song.jpeg",
+    "audio": "/songs/trending/song/Neethanea.mp3",
+    "mood": "love"
+  },
+  {
+    "id": "1775327031202",
+    "title": "Lutt Le Gaya",
+    "artist": "Shashwat",
+    "img": "/songs/trending/photo/lutt lai giya.jpeg",
+    "audio": "/songs/trending/song/Lutt.mp3",
+    "mood": "love"
+  },
+  {
+    "id": "1775327149981",
+    "title": "just a boy",
+    "artist": "Dxvid",
+    "img": "/songs/trending/photo/just a boy.jpeg",
+    "audio": "/songs/trending/song/just.mp3",
+    "mood": "ponk"
+  },
+  {
+    "id": "1775327335030",
+    "title": "Cyka",
+    "artist": "cosmo",
+    "img": "/songs/trending/photo/cyka.jpeg",
+    "audio": "/songs/trending/song/cyka.mp3",
+    "mood": "ponk"
+  },
+  {
+    "id": "1775330113739",
+    "title": "paka ponman",
+    "artist": "suhail",
+    "img": "/songs/trending/photo/paka ponman.jpeg",
+    "audio": "/songs/trending/song/paka.mp3",
+    "mood": "adrenaline"
+  },
+  {
+    "id": "1775330237919",
+    "title": "nahin milta ",
+    "artist": "asfar",
+    "img": "/songs/trending/photo/nahin milta song.jpeg",
+    "audio": "/songs/trending/song/nahin.mp3",
+    "mood": "love"
   }
   ],
   "history": [
